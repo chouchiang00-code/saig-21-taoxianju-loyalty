@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>陶仙居面碗示意图标</title>
+  <desc>为本题原创的 AI 辅助绘制 SVG，非商家官方标志。</desc>
+  <rect width="64" height="64" rx="19" fill="#b73d25"/>
+  <rect x="4" y="4" width="56" height="56" rx="16" stroke="#fff0cd" fill="none" opacity=".65"/>
+  <path d="M13 31q2 16 19 16t19-16H13Z" fill="#fff0cd"/>
+  <path d="M25 50h14M12 27h40M23 22q-3-3 0-6t1-5M32 22c-5-5 5-6 1-12M41 22q-3-3 0-6t0-4" stroke="#fff0cd" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M19 34q13 6 26 0" stroke="#b73d25" stroke-width="2" fill="none"/>
+</svg>

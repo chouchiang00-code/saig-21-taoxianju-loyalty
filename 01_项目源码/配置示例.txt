@@ -1,0 +1,20 @@
+陶仙居双端版 v2.0，仅监听 127.0.0.1，无需任何 API 密钥、真实支付或消息配置。
+
+默认启动并打开角色选择页
+node server.js --open
+
+直接打开顾客端或店主端
+node server.js --target customer --open
+node server.js --target owner --open
+
+一份完全独立的账本和端口
+node server.js --port 9121 --owner-port 9221 --data "./独立 账本" --open
+
+可选环境变量示例，限当前 PowerShell 窗口
+$env:TAO21_PORT = "9121"
+$env:TAO21_OWNER_PORT = "9221"
+$env:TAO21_DATA_DIR = ".\独立 账本"
+$env:TAO21_NO_OPEN = "1"
+node server.js
+
+TAO21_NO_OPEN 为 1 时不会自动打开浏览器。双端选择页在店主端的 /entry 路径。

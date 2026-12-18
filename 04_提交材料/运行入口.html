@@ -1,0 +1,12 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>陶仙居老顾客复购助手 | 运行入口</title>
+<style>
+body{background:#f7f5ed;color:#173e33;font:16px/1.8 "Microsoft YaHei",sans-serif;margin:0}main{max-width:660px;background:#fffefa;padding:clamp(18px,4vw,42px);margin:8vh auto;border-radius:20px;border:1px solid #deded0}h1{font-size:28px;margin:8px 0}small{color:#a03b1d}a{color:#145d48}strong{font-weight:600}code{overflow-wrap:anywhere;background:#eee;padding:2px 6px}p{margin:12px 0}.start{background:#154c40;color:#fff;padding:10px 20px;border-radius:10px;text-decoration:none;display:inline-block}.start.owner{background:#8e3b24}nav{margin-top:24px}nav a{margin-right:14px;white-space:nowrap}
+</style>
+<main><small>SAIG #21　T03 小店与本地生活</small><h1>陶仙居老顾客复购助手</h1>
+<p>双端版 v2.0　完整解压后，在安装了 Node.js 24 的 Windows 电脑上双击根目录的<strong>「一键启动.cmd」</strong>，保留首次启动的窗口。也可在「01_项目源码」运行 <code>node server.js --open</code>。</p>
+<p><a href="http://127.0.0.1:8221/entry">打开角色选择页</a>，或分别打开下方两个本机入口。</p>
+<p><a class="start" href="http://127.0.0.1:8121/" target="_blank" rel="noopener noreferrer">顾客端　8121</a>　<a class="start owner" href="http://127.0.0.1:8221/" target="_blank" rel="noopener noreferrer">店主端　8221</a></p>
+<p>两端选择同名账本。顾客入会后出示编号，店主点「查找会员」并输入编号，收银核销后顾客核对已更新的积分。已有会员可直接出示编号。电脑上也可单独双击「顾客端.cmd」或「店主端.cmd」。</p>
+<p>仅供本机虚构演示。无真实身份认证、支付或消息。需要保留新记录时请选择练习账本。重复启动复用成对的本机服务。端口冲突时，可在源码目录执行 <code>node server.js --port 9121 --owner-port 9221 --open</code> 并按窗口显示的新地址打开。</p>
+<nav><a href="../README.md">启动说明</a><a href="../01_项目源码/">项目源码</a><a href="../03_自测与验收/五分钟现场演示.md">五分钟演示</a></nav></main></html>

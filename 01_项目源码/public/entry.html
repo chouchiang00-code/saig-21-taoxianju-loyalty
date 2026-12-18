@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#164b40">
+  <title>陶仙居 · 选择工作入口</title>
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body data-role="entry">
+  <main class="entryPage wrap">
+    <div class="brand"><img src="/mark.svg" width="52" height="52" alt=""><span>陶仙居<small>鱼籽炸酱面</small></span></div>
+    <h1>老顾客复购助手</h1>
+    <p>选择一个入口，或分别打开两个窗口，体验同一笔消费在两端的变化。</p>
+    <div class="doors">
+      <a id="customerEntry" class="door customerDoor" href="http://127.0.0.1:__CUSTOMER_PORT__/" target="_blank" rel="noopener noreferrer">
+        <div><span>我的街坊会员卡</span><h2>顾客端</h2>
+          <p>自主入会，查看积分和生日券。<br>选择到店提醒，也能随时退订。</p></div>
+        <img src="/noodles.svg" alt="AI 辅助绘制的原创面碗插图">
+        <strong>打开顾客端　→</strong><small>127.0.0.1:__CUSTOMER_PORT__</small>
+      </a>
+      <a id="ownerEntry" class="door ownerDoor" href="http://127.0.0.1:__OWNER_PORT__/" target="_blank" rel="noopener noreferrer">
+        <div><span>门店工作台</span><h2>店主端</h2>
+          <p>查找会员，收银核销，处理退款。<br>复核提醒授权，查看复购明细。</p></div>
+        <svg viewBox="0 0 180 180" fill="none" aria-hidden="true"><path d="M36 72v75h108V72M24 71l17-40h98l17 40q-17 27-33 0-16 27-33 0-17 27-33 0-16 27-33 0Z" fill="#f8d28a" stroke="#623a27" stroke-width="5" stroke-linejoin="round"/><path d="M48 99h34v48H48zM94 99h38v30H94z" fill="#fff4d8" stroke="#623a27" stroke-width="5"/><path d="M57 71 66 32M90 71V32m33 39-9-39" stroke="#b74726" stroke-width="7"/></svg>
+        <strong>打开店主端　→</strong><small>127.0.0.1:__OWNER_PORT__</small>
+      </a>
+    </div>
+    <div class="demoLine"><b>双端演示</b><span>两端选择同一账本。顾客入会后出示会员号，店主按编号查找并核销生日券。已有会员可直接出示。</span></div>
+    <p class="entryNote">本机虚构演示　仅模拟消息与消费　原创插图由 AI 辅助绘制</p>
+  </main>
+</body>
+</html>

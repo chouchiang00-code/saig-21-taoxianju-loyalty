@@ -1,0 +1,471 @@
+{
+  "asOf": "2026-12-18",
+  "source": "独立内存演示账本",
+  "members": [
+    {
+      "member": {
+        "id": "G001",
+        "name": "小满",
+        "birthday": 12,
+        "joined": null,
+        "points": 0,
+        "channel": "",
+        "revision": 0
+      },
+      "coupons": [],
+      "orders": []
+    },
+    {
+      "member": {
+        "id": "M001",
+        "name": "青禾",
+        "birthday": 12,
+        "joined": "2026-10-14 09:00:00",
+        "points": 40,
+        "channel": "",
+        "revision": 0
+      },
+      "coupons": [
+        {
+          "code": "B2026-M001",
+          "memberId": "M001",
+          "validFrom": "2026-12-01",
+          "validTo": "2026-12-31",
+          "usedBy": null,
+          "state": "ready"
+        }
+      ],
+      "orders": [
+        {
+          "orderId": "S01-2",
+          "memberId": "M001",
+          "time": "2026-12-12 12:15:00",
+          "gross": 2200,
+          "discount": 0,
+          "paid": 2200,
+          "points": 22,
+          "coupon": null,
+          "status": "paid",
+          "closedAt": null
+        },
+        {
+          "orderId": "S01-1",
+          "memberId": "M001",
+          "time": "2026-11-26 12:15:00",
+          "gross": 1800,
+          "discount": 0,
+          "paid": 1800,
+          "points": 18,
+          "coupon": null,
+          "status": "paid",
+          "closedAt": null
+        }
+      ]
+    },
+    {
+      "member": {
+        "id": "M002",
+        "name": "阿舟",
+        "birthday": 12,
+        "joined": "2026-10-14 09:00:00",
+        "points": 44,
+        "channel": "",
+        "revision": 0
+      },
+      "coupons": [
+        {
+          "code": "B2026-M002",
+          "memberId": "M002",
+          "validFrom": "2026-12-01",
+          "validTo": "2026-12-31",
+          "usedBy": null,
+          "state": "ready"
+        }
+      ],
+      "orders": [
+        {
+          "orderId": "S02-2",
+          "memberId": "M002",
+          "time": "2026-12-13 12:15:00",
+          "gross": 2400,
+          "discount": 0,
+          "paid": 2400,
+          "points": 24,
+          "coupon": null,
+          "status": "paid",
+          "closedAt": null
+        },
+        {
+          "orderId": "S02-1",
+          "memberId": "M002",
+          "time": "2026-11-27 12:15:00",
+          "gross": 2000,
+          "discount": 0,
+          "paid": 2000,
+          "points": 20,
+          "coupon": null,
+          "status": "paid",
+          "closedAt": null
+        }
+      ]
+    },
+    {
+      "member": {
+        "id": "M003",
+        "name": "橙子",
+        "birthday": 12,
+        "joined": "2026-10-14 09:00:00",
+        "points": 48,
+        "channel": "",
+        "revision": 0
+      },
+      "coupons": [
+        {
+          "code": "B2026-M003",
+          "memberId": "M003",
+          "validFrom": "2026-12-01",
+          "validTo": "2026-12-31",
+          "usedBy": null,
+          "state": "ready"
+        }
+      ],
+      "orders": [
+        {
+          "orderId": "S03-2",
+          "memberId": "M003",
+          "time": "2026-12-14 12:15:00",
+          "gross": 2600,
+          "discount": 0,
+          "paid": 2600,
+          "points": 26,
+          "coupon": null,
+          "status": "paid",
+          "closedAt": null
+        },
+        {
+          "orderId": "S03-1",
+          "memberId": "M003",
+          "time": "2026-11-28 12:15:00",
+          "gross": 2200,
+          "discount": 0,
+          "paid": 2200,
+          "points": 22,
+          "coupon": null,
+          "status": "paid",
+          "closedAt": null
+        }
+      ]
+    },
+    {
+      "member": {
+        "id": "M004",
+        "name": "可乐",
+        "birthday": 12,
+        "joined": "2026-10-14 09:00:00",
+        "points": 52,
+        "channel": "",
+        "revision": 0
+      },
+      "coupons": [
+        {
+          "code": "B2026-M004",
+          "memberId": "M004",
+          "validFrom": "2026-12-01",
+          "validTo": "2026-12-31",
+          "usedBy": null,
+          "state": "ready"
+        }
+      ],
+      "orders": [
+        {
+          "orderId": "S04-2",
+          "memberId": "M004",
+          "time": "2026-12-15 12:15:00",
+          "gross": 2800,
+          "discount": 0,
+          "paid": 2800,
+          "points": 28,
+          "coupon": null,
+          "status": "paid",
+          "closedAt": null
+        },
+        {
+          "orderId": "S04-1",
+          "memberId": "M004",
+          "time": "2026-11-29 12:15:00",
+          "gross": 2400,
+          "discount": 0,
+          "paid": 2400,
+          "points": 24,
+          "coupon": null,
+          "status": "paid",
+          "closedAt": null
+        }
+      ]
+    },
+    {
+      "member": {
+        "id": "M005",
+        "name": "小雨",
+        "birthday": 12,
+        "joined": "2026-10-14 09:00:00",
+        "points": 26,
+        "channel": "",
+        "revision": 0
+      },
+      "coupons": [
+        {
+          "code": "B2026-M005",
+          "memberId": "M005",
+          "validFrom": "2026-12-01",
+          "validTo": "2026-12-31",
+          "usedBy": null,
+          "state": "ready"
+        }
+      ],
+      "orders": [
+        {
+          "orderId": "X05",
+          "memberId": "M005",
+          "time": "2026-12-16 11:05:00",
+          "gross": 2800,
+          "discount": 0,
+          "paid": 2800,
+          "points": 28,
+          "coupon": null,
+          "status": "cancelled",
+          "closedAt": "2026-12-16 11:12:00"
+        },
+        {
+          "orderId": "S05-1",
+          "memberId": "M005",
+          "time": "2026-11-30 12:15:00",
+          "gross": 2600,
+          "discount": 0,
+          "paid": 2600,
+          "points": 26,
+          "coupon": null,
+          "status": "paid",
+          "closedAt": null
+        }
+      ]
+    },
+    {
+      "member": {
+        "id": "M006",
+        "name": "初夏",
+        "birthday": 12,
+        "joined": "2026-10-14 09:00:00",
+        "points": 28,
+        "channel": "",
+        "revision": 0
+      },
+      "coupons": [
+        {
+          "code": "B2026-M006",
+          "memberId": "M006",
+          "validFrom": "2026-12-01",
+          "validTo": "2026-12-31",
+          "usedBy": null,
+          "state": "ready"
+        }
+      ],
+      "orders": [
+        {
+          "orderId": "X06",
+          "memberId": "M006",
+          "time": "2026-12-16 11:05:00",
+          "gross": 2800,
+          "discount": 0,
+          "paid": 2800,
+          "points": 28,
+          "coupon": null,
+          "status": "refunded",
+          "closedAt": "2026-12-16 11:12:00"
+        },
+        {
+          "orderId": "S06-1",
+          "memberId": "M006",
+          "time": "2026-12-01 12:15:00",
+          "gross": 2800,
+          "discount": 0,
+          "paid": 2800,
+          "points": 28,
+          "coupon": null,
+          "status": "paid",
+          "closedAt": null
+        }
+      ]
+    },
+    {
+      "member": {
+        "id": "M007",
+        "name": "阿岚",
+        "birthday": 12,
+        "joined": "2026-10-14 09:00:00",
+        "points": 30,
+        "channel": "",
+        "revision": 0
+      },
+      "coupons": [
+        {
+          "code": "B2026-M007",
+          "memberId": "M007",
+          "validFrom": "2026-12-01",
+          "validTo": "2026-12-31",
+          "usedBy": null,
+          "state": "ready"
+        }
+      ],
+      "orders": [
+        {
+          "orderId": "S07-1",
+          "memberId": "M007",
+          "time": "2026-12-02 12:15:00",
+          "gross": 3000,
+          "discount": 0,
+          "paid": 3000,
+          "points": 30,
+          "coupon": null,
+          "status": "paid",
+          "closedAt": null
+        }
+      ]
+    },
+    {
+      "member": {
+        "id": "M008",
+        "name": "小满月",
+        "birthday": 12,
+        "joined": "2026-10-14 09:00:00",
+        "points": 32,
+        "channel": "",
+        "revision": 0
+      },
+      "coupons": [
+        {
+          "code": "B2026-M008",
+          "memberId": "M008",
+          "validFrom": "2026-12-01",
+          "validTo": "2026-12-31",
+          "usedBy": null,
+          "state": "ready"
+        }
+      ],
+      "orders": [
+        {
+          "orderId": "S08-1",
+          "memberId": "M008",
+          "time": "2026-12-03 12:15:00",
+          "gross": 3200,
+          "discount": 0,
+          "paid": 3200,
+          "points": 32,
+          "coupon": null,
+          "status": "paid",
+          "closedAt": null
+        }
+      ]
+    },
+    {
+      "member": {
+        "id": "M009",
+        "name": "冬青",
+        "birthday": 12,
+        "joined": "2026-10-14 09:00:00",
+        "points": 34,
+        "channel": "",
+        "revision": 0
+      },
+      "coupons": [
+        {
+          "code": "B2026-M009",
+          "memberId": "M009",
+          "validFrom": "2026-12-01",
+          "validTo": "2026-12-31",
+          "usedBy": null,
+          "state": "ready"
+        }
+      ],
+      "orders": [
+        {
+          "orderId": "S09-1",
+          "memberId": "M009",
+          "time": "2026-12-04 12:15:00",
+          "gross": 3400,
+          "discount": 0,
+          "paid": 3400,
+          "points": 34,
+          "coupon": null,
+          "status": "paid",
+          "closedAt": null
+        }
+      ]
+    },
+    {
+      "member": {
+        "id": "M010",
+        "name": "栗子",
+        "birthday": 12,
+        "joined": "2026-10-14 09:00:00",
+        "points": 36,
+        "channel": "",
+        "revision": 0
+      },
+      "coupons": [
+        {
+          "code": "B2026-M010",
+          "memberId": "M010",
+          "validFrom": "2026-12-01",
+          "validTo": "2026-12-31",
+          "usedBy": null,
+          "state": "ready"
+        }
+      ],
+      "orders": [
+        {
+          "orderId": "S10-1",
+          "memberId": "M010",
+          "time": "2026-12-05 12:15:00",
+          "gross": 3600,
+          "discount": 0,
+          "paid": 3600,
+          "points": 36,
+          "coupon": null,
+          "status": "paid",
+          "closedAt": null
+        }
+      ]
+    },
+    {
+      "member": {
+        "id": "M011",
+        "name": "小桥",
+        "birthday": 11,
+        "joined": "2026-10-14 09:00:00",
+        "points": 0,
+        "channel": "",
+        "revision": 0
+      },
+      "coupons": [
+        {
+          "code": "B2027-M011",
+          "memberId": "M011",
+          "validFrom": "2027-11-01",
+          "validTo": "2027-11-30",
+          "usedBy": null,
+          "state": "future"
+        },
+        {
+          "code": "B2026-M011",
+          "memberId": "M011",
+          "validFrom": "2026-11-01",
+          "validTo": "2026-11-30",
+          "usedBy": null,
+          "state": "expired"
+        }
+      ],
+      "orders": []
+    }
+  ]
+}

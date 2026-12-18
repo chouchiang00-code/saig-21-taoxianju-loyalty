@@ -1,0 +1,9 @@
+{
+  "name": "taoxianju-local-members",
+  "version": "2.0.0",
+  "private": true,
+  "description": "陶仙居老顾客复购助手，离线规则与虚构账本",
+  "scripts": { "start": "node server.js", "test": "node --test test/business.test.js test/launch.test.js" },
+  "engines": { "node": ">=22.13.0" },
+  "dependencies": {}
+}

@@ -1,0 +1,36 @@
+# Local state, databases and environment
+.local/
+runtime/
+*.sqlite*
+*.db
+*.db-*
+*.log
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*secret*.json
+credentials*.json
+saig-data/
+00_SAIG*/
+# Test outputs, dependencies and local editors
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+node_modules/
+test-results/
+playwright-report/
+*.zip
+*.7z
+*.bak
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/
+_复测输出/
+_内部验证/
+_验证/
+重测结果/
