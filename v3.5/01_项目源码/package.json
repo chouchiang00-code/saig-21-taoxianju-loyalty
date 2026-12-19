@@ -1,0 +1,9 @@
+{
+  "name": "taoxianju-local-members",
+  "version": "3.5.0",
+  "private": true,
+  "description": "陶仙居老顾客复购助手，双端点单、会员画像和本地智能问答",
+  "scripts": { "start": "node server.js", "test": "node --test test/*.test.js" },
+  "engines": { "node": ">=22.13.0" },
+  "dependencies": {}
+}

@@ -34,3 +34,13 @@ _复测输出/
 _内部验证/
 _验证/
 重测结果/
+
+# SQLite state, private inputs and local configuration
+*.db3
+*.wal
+*.journal
+*.jsonl
+*.dpapi
+!.env.example
+.runtime/
+*.pyc

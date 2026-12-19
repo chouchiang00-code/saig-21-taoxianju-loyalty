@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#164b40">
+  <title>陶仙居 · 顾客端 · 点单与会员卡</title>
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/customer.css">
+  <script src="/shared.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body data-role="customer">
+  <header class="mast">
+    <div class="wrap bar">
+      <a href="/" class="brand" aria-label="陶仙居顾客端首页">
+        <img src="/mark.svg" width="46" height="46" alt="">
+        <span>陶仙居<small>鱼籽炸酱面</small></span>
+        <strong class="roleBadge">顾客端</strong>
+      </a>
+      <div class="customerWord">点单与会员卡</div>
+      <div class="workspace">
+        <div class="syncState" id="sync">正在连接</div>
+        <select id="book" aria-label="选择账本"><option value="demo">演示账本</option><option value="fish">开售演示</option><option value="mini">三人抽测</option><option value="own">练习账本</option></select>
+        
+      </div>
+    </div>
+  </header>
+  <main class="wrap" id="screen"><p class="muted">正在打开本地账本…</p></main>
+  <footer class="wrap">
+    <span>陶仙居老顾客复购助手　原创插图由 AI 辅助绘制</span>
+    <span>本地规则模式　虚构顾客　无真实支付或消息</span>
+    <button class="slim" data-act="rules">查看使用规则</button>
+  </footer>
+  <dialog id="modal" aria-labelledby="dialogTitle"></dialog>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

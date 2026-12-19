@@ -1,0 +1,159 @@
+/* 点单、结算和会员权益 */
+.shortSwitch{display:none}
+.ordering,.benefits{display:grid;grid-template-columns:minmax(0,1.23fr) minmax(0,1fr);gap:20px}
+.benefits,.ledger{margin-top:20px}
+.ordering fieldset{min-width:0;margin:0;padding:0;border:0}
+.ordering legend{padding:0}
+.visuallyHidden{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+.menuCard{padding:28px 32px 32px;gap:18px}
+.menuIntro{position:relative;display:flex;justify-content:center;flex-direction:column;flex:1;min-height:121px}
+.menuIntro h2{margin-top:15px;font-size:clamp(26px,2.7vw,38px)}
+.menuIntro .bowl{height:160px;width:41%;right:-6px;top:50%;transform:translateY(-50%);object-fit:contain}
+.menuGrid,.tasteGrid,.optIn,.settleButtons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.menuGrid label,.tasteGrid label,.optIn label{position:relative;cursor:pointer}
+.menuGrid label>span,.tasteGrid label>span{display:flex;align-items:center;border:1px solid #f6e6ba5e;border-radius:12px;background:#fff9e309;color:#fff7e0;transition:background .15s,border-color .15s,color .15s}
+.menuGrid label>span{justify-content:space-between;gap:4px;font-size:16px;padding:12px 15px}
+.menuGrid label>span>span{font-family:Arial,sans-serif;font-weight:600}
+.menuGrid input,.tasteGrid input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.menuGrid input:hover+span,.tasteGrid input:hover+span{border-color:var(--pale);background:#fff9e318}
+.menuGrid input:focus-visible+span,.tasteGrid input:focus-visible+span{outline:3px solid #f6bc59;outline-offset:3px}
+.menuGrid input:checked+span,.tasteGrid input:checked+span{background:var(--pale);border-color:var(--pale);color:#173b32;font-weight:700}
+.tasteGrid{grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.tasteGrid legend{margin-bottom:10px;letter-spacing:.12em;font-size:14px;color:#f6d79e;font-weight:600}
+.tasteGrid label>span{justify-content:center;padding:8px 0;border-radius:24px}
+.settleCard{display:flex;flex-direction:column;justify-content:center;padding:24px 26px}
+.settleCard .sectionHead{margin-bottom:12px}
+.orderLine,.enrollTitle,.enrollTitle label,.standalone,.membership,.membership>div:first-child{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.orderLine,.receiptNote{padding-bottom:16px;border-bottom:1px dashed #cad3c6;margin-bottom:16px}
+.orderLine b{font-size:17px}
+.orderLine small{font-size:14px;font-weight:400;margin-top:0}
+.orderLine strong{font:700 30px/1.25 Arial,sans-serif;color:var(--red)}
+.enrollTitle{margin-bottom:6px}
+.enrollTitle label{font-size:14px}
+.enrollTitle select{padding:6px 9px;background:var(--paper)}
+.ordering .optIn{margin:12px 0 7px}
+.optIn legend{font-weight:600;font-size:14px;margin-bottom:7px}
+.optIn legend span{font-size:13px;font-weight:400;color:var(--muted)}
+.optIn label{display:flex;align-items:center;justify-content:center;gap:8px;min-height:42px;font-size:14px;background:var(--paper);border:1px solid #e7e5da;border-radius:10px}
+.optIn input{height:17px;width:17px;margin:0;accent-color:var(--green);cursor:pointer}
+.optIn label:has(:checked){background:var(--soft);color:var(--green);border-color:var(--green)}
+.settleButtons{margin-top:18px}
+.settleButtons button{padding-inline:8px}
+.guestHint{margin-top:8px}
+.standalone{margin-top:16px;padding-top:12px;border-top:1px solid var(--line);flex-wrap:wrap}
+.standalone .link:first-child{color:var(--muted);font-weight:500}
+.standalone .link{min-height:30px}
+.membership{margin:6px 0 24px;background:var(--soft);padding:18px;border-radius:13px;color:var(--green);flex-wrap:wrap}
+.membership>div:first-child{align-items:baseline}
+.membership .balance{color:var(--green);font-size:36px;overflow-wrap:anywhere}
+.membership .link{margin-top:5px}
+.membership small{margin:0}
+.receiptCard h2{margin-top:35px}
+.receiptCard .bowl{top:7%;max-width:310px}
+.receiptCard p{font-size:16px}
+.receiptPaid{display:flex;align-items:baseline;gap:10px;margin:20px 0}
+.receiptPaid strong{font:700 38px/1.3 Arial,sans-serif;color:var(--pale)}
+.receiptCard .clubFoot{flex-wrap:wrap}
+.receiptCard code{color:inherit}
+.benefits .panel{justify-content:flex-start}
+.subscribe .historyLink{margin-top:0}
+.subscribe .actions{justify-content:space-between}
+.subscribe .danger{padding-inline:14px}
+.orders .ledgerRow:last-child{padding-bottom:0}
+@media(max-width:1040px){
+  .ordering,.benefits{grid-template-columns:minmax(0,1.14fr) minmax(0,1fr);gap:16px}
+  .benefits,.ledger{margin-top:16px}
+  .menuCard{padding:24px}
+  .menuIntro .bowl{height:145px}
+  .menuGrid label>span{padding:12px 10px;font-size:15px}
+  .settleCard{padding:20px}
+}
+@media(max-width:880px){
+  .ordering{grid-template-columns:minmax(0,1fr)}
+  .benefits{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .menuCard{gap:14px}
+  .menuIntro{min-height:98px}
+  .menuIntro h2{font-size:31px}
+  .menuIntro .bowl{height:133px;right:-2px}
+  .menuGrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .menuGrid label>span{padding-inline:13px}
+  .tasteGrid label>span{padding-block:9px}
+  .settleCard .sectionHead{margin-bottom:7px}
+  .receiptCard .bowl{max-width:278px}
+  .receiptCard h2{margin-top:22px}
+  .receiptCard p{margin-bottom:8px}
+}
+@media(max-width:640px){
+  .ordering,.benefits{grid-template-columns:minmax(0,1fr);gap:13px}
+  .benefits,.ledger{margin-top:13px}
+  body[data-role=customer] .bar{padding:10px 0}
+  .headline{margin-top:12px;gap:6px;margin-bottom:12px}
+  .customerTools{width:auto;gap:10px}
+  .shortSwitch{display:inline}
+  .fullSwitch{display:none}
+  .customerTools .small svg{display:none}
+  #toast{top:10px;bottom:auto;font-size:13px;padding:10px 14px;max-width:calc(100% - 20px)}
+  .headline h1{font-size:23px}
+  .eyebrow{margin-bottom:2px}
+  .customerTools button{min-height:36px}
+  .customerTools .small{padding:7px 11px}
+  .menuCard{padding:18px;gap:9px}
+  .menuIntro{min-height:78px}
+  .menuIntro .bowl{height:91px;max-width:147px;right:-3px}
+  .menuIntro h2{font-size:clamp(21px,5.8vw,27px);margin-top:8px}
+  .menuGrid,.optIn,.settleButtons{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+  .menuGrid label>span{padding:9px 10px;font-size:14px;border-radius:10px}
+  .tasteGrid{gap:5px}
+  .tasteGrid legend{margin-bottom:5px;font-size:12px}
+  .tasteGrid label>span{padding:7px 0;font-size:14px}
+  .settleCard{padding:16px}
+  .settleCard .sectionHead{margin-bottom:6px}
+  .orderLine,.receiptNote{padding-bottom:8px;margin-bottom:8px}
+  .orderLine b{font-size:15px}
+  .orderLine small{font-size:13px}
+  .orderLine strong{font-size:26px}
+  .optIn label{font-size:13px;gap:6px}
+  .optIn input{width:16px;height:16px}
+  .settleCard .muted{font-size:12px}
+  .settleButtons{margin-top:10px}
+  .standalone{margin-top:12px;padding-top:7px}
+  .standalone .link{font-size:13px}
+  .receiptCard .bowl{top:7%;max-width:190px}
+  .receiptCard p{font-size:13px}
+  .receiptPaid{margin:13px 0}
+  .receiptPaid strong{font-size:30px}
+  .membership{margin-bottom:14px;padding:13px}
+}
+@media(max-width:380px){
+  .menuCard{padding:15px}
+  .headline h1{font-size:21px}
+  .customerTools{gap:8px}
+  .customerTools .small{font-size:13px;padding-inline:8px}
+  .menuIntro .bowl{height:88px}
+  .menuGrid label>span{padding-inline:7px;font-size:13px}
+  .settleCard{padding:13px}
+  .optIn label{gap:5px;font-size:12px}
+  .enrollTitle label{font-size:13px}
+  .receiptPaid strong{font-size:26px}
+}
+
+.menuGrid label>span{height:100%}.menuGrid label>span>span{white-space:nowrap}
+.menuGrid .dishStatus{display:block;font-size:12px;color:var(--pale);line-height:1.4;margin-top:3px}
+.menuGrid input:checked+span .dishStatus{color:#714614}
+.menuGrid label>span>b{overflow-wrap:anywhere}
+@media(max-width:450px){.dishStatus{font-size:11px}.menuGrid label>span{gap:2px}.menuGrid label>span>span{font-size:13px}}
+
+.dailyOffers{margin-top:16px}.dailyOffers h2{font-size:17px}
+.updateRow{display:flex;align-items:center;justify-content:space-between;gap:8px;border-top:1px solid var(--line);padding:12px 0 0;margin-top:12px;font-size:14px}
+.updateRow p{font-size:13px;line-height:1.65;color:var(--muted);margin:3px 0 0}
+.updateRow .roeReceipt{color:#953920}
+@media(max-width:520px){.updateRow{flex-wrap:wrap}}
+
+.menuGrid label>span>b,.orderLine>b{max-width:100%;min-width:0}
+.purchaseState .menuNote{font-weight:600;overflow-wrap:anywhere}
+.menuGrid{max-height:400px;overflow:auto;scrollbar-width:thin}
+.menuGrid input:focus-visible+span{outline-offset:-3px}
+.purchaseState,.orders .ledgerRow,.updateRow>div,.receiptCard p,.receiptCard small{overflow-wrap:anywhere}
+@media(max-width:640px){.menuGrid{max-height:280px}.orderLine{flex-wrap:wrap}}
+
+.orderRow,.ticket,.ledgerRow,.receiptCard,.reportItem,.orderLine,code{overflow-wrap:anywhere;min-width:0}
